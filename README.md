@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
   <img src="assets/logo.png" alt="Sfera Reuploader" width="720">
