@@ -11,7 +11,7 @@
       <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/Sfera-Reuploader/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">
     </a>
     <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases/latest">
-      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/Sfera-Reuploader?include_prereleases&sort=semver&style=for-the-badge&label=Beta&color=2563eb">
+      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/Sfera-Reuploader?include_prereleases&sort=semver&style=for-the-badge&label=Releases&color=2563eb">
     </a>
     <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/blob/main/LICENSE">
       <img src="https://img.shields.io/github/license/theintelligenceofpeanut-lab/Sfera-Reuploader?style=for-the-badge&color=2563eb">
