@@ -11,7 +11,7 @@
   <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">
     <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=flat-square&label=release&color=yellow">
   </a>
-  <a href="https://discord.gg/TVOJINVITE">
+  <a href="https://discord.gg/mveja3MSsW">
     <img src="https://img.shields.io/discord/SERVERID?style=flat-square&label=discord&color=yellow">
   </a>
 
