@@ -7,10 +7,10 @@
   <p><b>reuploads Roblox animations so you can use them in your own place</b></p>
 
   <p>
-    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
+    <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases/tag/1.0.0">
       <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">
     </a>
-    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
+    <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases/tag/1.0.0">
       <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?include_prereleases&sort=semver&style=for-the-badge&label=Beta&color=2563eb">
     </a>
     <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/blob/main/LICENSE">
