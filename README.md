@@ -1,19 +1,15 @@
+ <div align="center">
 
+  <img src="assets/logo.png" alt="Sfera Reuploader" width="720">
 
-<p align="center">
-  <img src="assets/logo.png" alt="SFERA REUPLOADER" width="720">
-</p>
+  <h1>Sfera Reuploader</h1>
+  <p><b>Roblox Animation Reuploading Tool</b></p>
 
-<p align="center">
-  <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
-    <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=flat-square&label=downloads&color=yellow">
-  </a>
-  <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">
-    <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=flat-square&label=release&color=yellow">
-  </a>
-  <a href="https://discord.gg/mveja3MSsW">
-    <img src="https://img.shields.io/discord/SERVERID?style=flat-square&label=discord&color=yellow">
-  </a>
+  <p>     Automatically find, reupload and replace animation assets across your Roblox experience.   </p>
+
+  <p>     <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">       <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">     </a>     <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">       <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=for-the-badge&label=Latest%20Release&color=2563eb">     </a>     <a href="https://discord.gg/mveja3MSsW">       <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white">     </a>   </p>
+
+  <br>
 
 # Sfera-Reuploader
 
