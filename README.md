@@ -9,8 +9,8 @@
     <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
       <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">
     </a>
-    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">
-      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=for-the-badge&label=Latest%20Release&color=2563eb">
+    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
+      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?include_prereleases&sort=semver&style=for-the-badge&label=Beta&color=2563eb">
     </a>
     <a href="https://discord.gg/mveja3MSsW">
       <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white">
@@ -23,7 +23,7 @@
 
 Finds every animation in a place, uploads a copy to your account, and swaps the old ID for the new one. Local server plus a Studio plugin, nothing in between.
 
-> **Beta, animations only.** Sounds, meshes and themes are not in this build. Settings are still moving around, so expect a breaking change or two before 1.0. Bug reports go to Discord, not to the issue tracker with no detail.
+> **Beta, animations only.** No sounds, meshes, decals or gamepasses. Settings are still moving around, so expect a breaking change or two before 1.0. Bug reports go to Discord, not to the issue tracker with no detail.
 
 ## What it does
 
@@ -32,14 +32,10 @@ Finds every animation in a place, uploads a copy to your account, and swaps the 
 - Replaces the ID right after the upload lands, in `AnimationId` and in script sources
 - Skips animations you already own, so a second run doesn't duplicate
 
-## What it doesn't do
-
-- Sounds, meshes, decals, gamepasses
-
 ## Install
 
 1. Run `SferaReuploader.exe`. From source: `node reuploader.js`.
-2. Type `N`, give the profile a name, paste your `.ROBLOSECURITY` cookie, then your Open Cloud key. Both are masked. The key needs `asset:read` and `asset:write`.
+2. Type `N`, give the profile a name, paste your `.ROBLOSECURITY` cookie. The Open Cloud key is optional but without it more uploads fall back to the slower legacy endpoint. Both fields are masked.
 3. The app writes the plugin into your Plugins folder and starts Studio.
 4. In Studio: **Game Settings → Security → Allow HTTP Requests**. Save, then restart Studio once so the plugin actually loads.
 5. On first load, click **Allow** on the script injection prompt.
@@ -50,11 +46,9 @@ If the panel sits on `looking for server`, the app isn't running or the port is 
 
 Click `reupload selected` or `reupload all` in the panel or on the toolbar. Progress goes to the panel and to the dashboard at `http://localhost:38073/ui`.
 
-
 ## Speed
 
-24 workers, uploads capped at 1800/min, reads at 3000/min. Roughly 500 animations in two or three minutes on a good connection. (STILL BETA)
-
+24 workers, uploads capped at 1800/min, reads at 3000/min. Roughly 500 animations in two or three minutes on a good connection. (still beta)
 
 ## Credits
 
