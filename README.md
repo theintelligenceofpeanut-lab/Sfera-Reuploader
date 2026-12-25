@@ -1,3 +1,4 @@
+```html
 <div align="center">
 
   <img src="assets/logo.png" alt="Sfera Reuploader" width="720">
@@ -12,12 +13,16 @@
     <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
       <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?include_prereleases&sort=semver&style=for-the-badge&label=Beta&color=2563eb">
     </a>
+    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/blob/main/LICENSE">
+      <img src="https://img.shields.io/github/license/theintelligenceofpeanut-lab/REPO?style=for-the-badge&color=2563eb">
+    </a>
     <a href="https://discord.gg/mveja3MSsW">
       <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white">
     </a>
   </p>
 
 </div>
+```
 
 ---
 
