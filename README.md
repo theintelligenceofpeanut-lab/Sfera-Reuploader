@@ -4,17 +4,17 @@
   <img src="assets/logo.png" alt="Sfera Reuploader" width="720">
 
   <h1>Sfera Reuploader</h1>
-  <p><b>reuploads Roblox animations so you can use them in your own place</b></p>
+  <p><b>Reuploads Roblox animations so you can use them in your own place.</b></p>
 
   <p>
-    <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases/tag/1.0.0">
-      <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">
+    <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases">
+      <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/Sfera-Reuploader/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">
     </a>
-    <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases/tag/1.0.0">
-      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?include_prereleases&sort=semver&style=for-the-badge&label=Beta&color=2563eb">
+    <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases/latest">
+      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/Sfera-Reuploader?include_prereleases&sort=semver&style=for-the-badge&label=Beta&color=2563eb">
     </a>
     <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/theintelligenceofpeanut-lab/REPO?style=for-the-badge&color=2563eb">
+      <img src="https://img.shields.io/github/license/theintelligenceofpeanut-lab/Sfera-Reuploader?style=for-the-badge&color=2563eb">
     </a>
     <a href="https://discord.gg/mveja3MSsW">
       <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white">
@@ -22,6 +22,7 @@
   </p>
 
 </div>
+
 ```
 
 ---
