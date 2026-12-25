@@ -1,1 +1,42 @@
+
+
+<p align="center">
+  <img src="assets/logo.png" alt="SFERA REUPLOADER" width="720">
+</p>
+
+<p align="center">
+  <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
+    <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=flat-square&label=downloads&color=yellow">
+  </a>
+  <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">
+    <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=flat-square&label=release&color=yellow">
+  </a>
+  <a href="https://discord.gg/TVOJINVITE">
+    <img src="https://img.shields.io/discord/SERVERID?style=flat-square&label=discord&color=yellow">
+  </a>
+
 # Sfera-Reuploader
+
+Finds every `Animation` in a place, reuploads it to your account, and swaps the old ID for the new one — in properties and in script sources. Runs as a local server; a Studio plugin does the reading and writing.
+
+**v1.0-beta — animations only.** Gamepass icons, sounds, meshes, themes and filters are locked until they stop breaking.
+
+## How it works
+
+1. App starts a localhost server and drops a plugin into your Studio plugins folder.
+2. Studio connects, you press Reupload.
+3. Plugin collects animation IDs and hands them over.
+4. App downloads each asset, uploads a copy under your account.
+5. Plugin writes the new IDs back as the uploads land. One undo waypoint covers the whole run.
+
+Nothing leaves your machine except the Roblox API calls made with your own credentials.
+
+
+## Setup
+
+1. Run `SferaReuploader.exe`, or `node reuploader.js` from source.
+2. Press `4`, enter a profile name, paste your `.ROBLOSECURITY` cookie and your Open Cloud key. Both are masked.
+3. The app installs the plugin and opens Studio.
+4. In Studio: **Game Settings → Security → Allow HTTP Requests**, then restart Studio once so the plugin loads.
+5. On first plugin load, click **Allow** on the script injection prompt.
+
