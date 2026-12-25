@@ -1,38 +1,61 @@
- <div align="center">
+<div align="center">
 
   <img src="assets/logo.png" alt="Sfera Reuploader" width="720">
 
   <h1>Sfera Reuploader</h1>
-  <p><b>Roblox Animation Reuploading Tool</b></p>
+  <p><b>reuploads Roblox animations so you can use them in your own place</b></p>
 
-  <p>     Automatically find, reupload and replace animation assets across your Roblox experience.   </p>
+  <p>
+    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">
+      <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">
+    </a>
+    <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">
+      <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=for-the-badge&label=Latest%20Release&color=2563eb">
+    </a>
+    <a href="https://discord.gg/mveja3MSsW">
+      <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+    </a>
+  </p>
 
-  <p>     <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases">       <img src="https://img.shields.io/github/downloads/theintelligenceofpeanut-lab/REPO/total?style=for-the-badge&logo=github&label=Downloads&color=2563eb">     </a>     <a href="https://github.com/theintelligenceofpeanut-lab/REPO/releases/latest">       <img src="https://img.shields.io/github/v/release/theintelligenceofpeanut-lab/REPO?style=for-the-badge&label=Latest%20Release&color=2563eb">     </a>     <a href="https://discord.gg/mveja3MSsW">       <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white">     </a>   </p>
+</div>
 
-  <br>
+---
 
-# Sfera-Reuploader
+Finds every animation in a place, uploads a copy to your account, and swaps the old ID for the new one. Local server plus a Studio plugin, nothing in between.
 
-Finds every `Animation` in a place, reuploads it to your account, and swaps the old ID for the new one — in properties and in script sources. Runs as a local server; a Studio plugin does the reading and writing.
+> **Beta, animations only.** Sounds, meshes and themes are not in this build. Settings are still moving around, so expect a breaking change or two before 1.0. Bug reports go to Discord, not to the issue tracker with no detail.
 
-**v1.0-beta — animations only.** Gamepass icons, sounds, meshes, themes and filters are locked until they stop breaking.
+## What it does
 
-## How it works
+- Scans the whole place or just your selection
+- Uploads a copy of every animation it finds, under your account or a group you pick
+- Replaces the ID right after the upload lands, in `AnimationId` and in script sources
+- Skips animations you already own, so a second run doesn't duplicate
 
-1. App starts a localhost server and drops a plugin into your Studio plugins folder.
-2. Studio connects, you press Reupload.
-3. Plugin collects animation IDs and hands them over.
-4. App downloads each asset, uploads a copy under your account.
-5. Plugin writes the new IDs back as the uploads land. One undo waypoint covers the whole run.
+## What it doesn't do
 
-Nothing leaves your machine except the Roblox API calls made with your own credentials.
+- Sounds, meshes, decals, gamepasses
+
+## Install
+
+1. Run `SferaReuploader.exe`. From source: `node reuploader.js`.
+2. Type `N`, give the profile a name, paste your `.ROBLOSECURITY` cookie, then your Open Cloud key. Both are masked. The key needs `asset:read` and `asset:write`.
+3. The app writes the plugin into your Plugins folder and starts Studio.
+4. In Studio: **Game Settings → Security → Allow HTTP Requests**. Save, then restart Studio once so the plugin actually loads.
+5. On first load, click **Allow** on the script injection prompt.
+
+If the panel sits on `looking for server`, the app isn't running or the port is wrong. The port is printed in the app console.
+
+## Using it
+
+Click `reupload selected` or `reupload all` in the panel or on the toolbar. Progress goes to the panel and to the dashboard at `http://localhost:38073/ui`.
 
 
-## Setup
+## Speed
 
-1. Run `SferaReuploader.exe`, or `node reuploader.js` from source.
-2. Press `4`, enter a profile name, paste your `.ROBLOSECURITY` cookie and your Open Cloud key. Both are masked.
-3. The app installs the plugin and opens Studio.
-4. In Studio: **Game Settings → Security → Allow HTTP Requests**, then restart Studio once so the plugin loads.
-5. On first plugin load, click **Allow** on the script injection prompt.
+24 workers, uploads capped at 1800/min, reads at 3000/min. Roughly 500 animations in two or three minutes on a good connection. (STILL BETA)
 
+
+## Credits
+
+Based on [Asset-Reuploader](https://github.com/kartFr/Asset-Reuploader) by [kartFr](https://github.com/kartFr) and [bacfr](https://github.com/bacfr). The creator-place trick, the batch delivery format and the upload flow are theirs. This is a single-file rewrite with a different UI, so it doesn't share their plugin protocol.
