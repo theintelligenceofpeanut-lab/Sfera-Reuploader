@@ -1,10 +1,9 @@
-
 <div align="center">
 
   <img src="assets/logo.png" alt="Sfera Reuploader" width="720">
 
   <h1>Sfera Reuploader</h1>
-  <p><b>Reuploads Roblox animations so you can use them in your own place.</b></p>
+  <p><b>Reuploads Roblox animations, sounds and images so you can use them in your own place.</b></p>
 
   <p>
     <a href="https://github.com/theintelligenceofpeanut-lab/Sfera-Reuploader/releases">
@@ -26,16 +25,18 @@
 
 ---
 
-Finds every animation in a place, uploads a copy to your account, and swaps the old ID for the new one. Local server plus a Studio plugin, nothing in between.
+Finds assets in a place, uploads a copy to your account, and swaps the old ID for the new one. Local server plus a Studio plugin, nothing in between.
 
-> **Beta, animations only.** No sounds, meshes, decals or gamepasses. Settings are still moving around, so expect a breaking change or two before 1.0. Bug reports go to Discord, not to the issue tracker with no detail.
+> **Beta.** Animations, sounds and images only. No meshes, gamepasses or filters. Settings are still moving around, so expect a breaking change or two before 1.0. Bug reports go to Discord, not to the issue tracker with no detail.
 
 ## What it does
 
 - Scans the whole place or just your selection
-- Uploads a copy of every animation it finds, under your account or a group you pick
-- Replaces the ID right after the upload lands, in `AnimationId` and in script sources
-- Skips animations you already own, so a second run doesn't duplicate
+- Three tabs: animations, sounds, images
+- Uploads a copy of everything it finds, under your account or a group you pick
+- Replaces the ID right after the upload lands, in properties and in script sources
+- Skips assets you already own, so a second run doesn't duplicate
+- Themes and accents in Settings
 
 ## Install
 
@@ -49,11 +50,13 @@ If the panel sits on `looking for server`, the app isn't running or the port is 
 
 ## Using it
 
-Click `reupload selected` or `reupload all` in the panel or on the toolbar. Progress goes to the panel and to the dashboard at `http://localhost:38073/ui`.
+Pick a tab, then `reupload selected` or `reupload all` in the panel or on the toolbar. Progress goes to the panel and to the dashboard at `http://localhost:38073/ui`.
+
+Sounds need a place you own so download URLs resolve.
 
 ## Speed
 
-24 workers, uploads capped at 1800/min, reads at 3000/min. Roughly 500 animations in two or three minutes on a good connection. (still beta)
+24 workers, uploads capped at 1800/min, reads at 3000/min. Roughly 500 assets in two or three minutes on a good connection. (still beta)
 
 ## Credits
 
